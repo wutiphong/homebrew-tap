@@ -5,23 +5,23 @@ class Podlight < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/wutiphong/podlight/releases/download/v0.1.0-alpha.17/podlight-v0.1.0-alpha.17-aarch64-apple-darwin.tar.gz"
-      sha256 "62c733543d7e82f00aee617cf50383715d81f88666b244bc21eae1c093cf9863"
+      url "https://github.com/wutiphong/podlight/releases/download/v0.1.0-alpha.18/podlight-v0.1.0-alpha.18-aarch64-apple-darwin.tar.gz"
+      sha256 "cce005463620a40e9416380703efc35a91e5b293fa981df47b693cd2bad4f4af"
     end
     on_intel do
-      url "https://github.com/wutiphong/podlight/releases/download/v0.1.0-alpha.17/podlight-v0.1.0-alpha.17-x86_64-apple-darwin.tar.gz"
-      sha256 "7535976fc40ea6da77c839f3b7a8d246ef70afb1c91c7f6c1a4cf030716c20d4"
+      url "https://github.com/wutiphong/podlight/releases/download/v0.1.0-alpha.18/podlight-v0.1.0-alpha.18-x86_64-apple-darwin.tar.gz"
+      sha256 "bf6ba4067d98b635517b18c22e5ede4ec74d1ee81f7cee85daeaad7d54a12c48"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/wutiphong/podlight/releases/download/v0.1.0-alpha.17/podlight-v0.1.0-alpha.17-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "1f9c5112099625d50c81ed81429481b3468785182fbda295169c071f18b16ce0"
+      url "https://github.com/wutiphong/podlight/releases/download/v0.1.0-alpha.18/podlight-v0.1.0-alpha.18-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "7522f295fa0a6cdc185f9d169f8746c36a3719c6927afc56ac9f23d9e673a327"
     end
     on_intel do
-      url "https://github.com/wutiphong/podlight/releases/download/v0.1.0-alpha.17/podlight-v0.1.0-alpha.17-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "81bb07fe36d635eb3afb277619569b27012fe647708d359d774fb85901d9ce6a"
+      url "https://github.com/wutiphong/podlight/releases/download/v0.1.0-alpha.18/podlight-v0.1.0-alpha.18-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "92af62b0bb58c87c0e6deeaff47611055a49465460bb0ae5a239f2c181496958"
     end
   end
 
